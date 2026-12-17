@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.0](https://github.com/blt950/where2fly/compare/v3.2.0...v3.3.0) (2026-12-17)
+
+
+### Features
+
+* new mobil and tablet design ([#402](https://github.com/blt950/where2fly/issues/402)) ([861b290](https://github.com/blt950/where2fly/commit/861b29062ae8829ab7629402eeee7c357870b195))
+
 ## [3.2.0](https://github.com/blt950/where2fly/compare/v3.1.8...v3.2.0) (2026-12-10)
 
 
