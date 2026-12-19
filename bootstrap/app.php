@@ -60,6 +60,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'password_confirmation',
         ]);
 
+        $middleware->authenticateSessions();
+
         $middleware->web(append: [
             UserActive::class,
             AdminVariables::class,
